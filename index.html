@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClipVault — 48 kHz Editing SFX & Content-ID-Safe Short-Form Music Beds</title>
+  <meta name="description" content="36 broadcast-ready 48 kHz editing SFX and 12 -14 LUFS short-form background beds for YouTube Shorts, TikTok, Reels, and podcasts. Zero Content ID claims. 10 free MIT SFX included." />
+  <style>
+    :root {
+      --bg: #111110;
+      --surface: #191917;
+      --surface-2: #22211e;
+      --border: #2e2d29;
+      --text: #f3f1eb;
+      --muted: #a19d92;
+      --accent: #e05a2b;
+      --accent-soft: rgba(224, 90, 43, 0.14);
+      --ok: #4cb97b;
+      --radius: 10px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      background: rgba(17, 17, 16, 0.92);
+      backdrop-filter: blur(10px);
+      z-index: 20;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      font-size: 1.05rem;
+    }
+    .brand-mark {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.9rem;
+    }
+    .nav-links a { text-decoration: none; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { border-color: #555249; }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover { background: #c94c20; border-color: #c94c20; }
+
+    .hero {
+      padding: 58px 0 38px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 4.4vw, 3.15rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      max-width: 18ch;
+    }
+    .lead {
+      color: var(--muted);
+      max-width: 64ch;
+      font-size: 1.05rem;
+      margin: 0 0 26px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .spec-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    .spec-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+    }
+    .spec-k {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .spec-v {
+      font-weight: 600;
+      font-size: 0.98rem;
+      margin-top: 3px;
+    }
+
+    section { padding: 44px 0; border-bottom: 1px solid var(--border); }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0;
+      font-size: 1.45rem;
+      letter-spacing: -0.02em;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .tab {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .sfx-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      gap: 10px;
+    }
+    .sfx-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      text-align: left;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.12s ease, background 0.12s ease;
+    }
+    .sfx-card:hover { border-color: #555249; background: var(--surface-2); }
+    .sfx-card.playing { border-color: var(--accent); background: var(--accent-soft); }
+    .sfx-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .sfx-name { font-weight: 600; font-size: 0.9rem; }
+    .badge {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .badge-free {
+      border-color: rgba(76, 185, 123, 0.45);
+      color: var(--ok);
+    }
+    .sfx-meta {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .track-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 12px;
+    }
+    .track-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .track-card.playing { border-color: var(--accent); }
+    .track-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .play-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .track-card.playing .play-btn {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .track-info { flex: 1; min-width: 0; }
+    .track-title { font-weight: 600; font-size: 0.95rem; }
+    .track-cat { font-family: var(--mono); font-size: 0.74rem; color: var(--muted); }
+    .bar-wrap {
+      height: 4px;
+      background: #2b2a26;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.08s linear;
+    }
+
+    .compare {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .plan {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .plan.pro { border-color: var(--accent); }
+    .plan h3 { margin: 0; font-size: 1.05rem; font-weight: 600; }
+    .price {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+    .price span { font-size: 0.9rem; color: var(--muted); font-weight: 400; }
+    .plan ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    footer {
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: var(--text); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#"><span class="brand-mark"></span>ClipVault</a>
+      <nav class="nav-links">
+        <a href="#sfx">36 Editing SFX</a>
+        <a href="#beds">12 Music Beds</a>
+        <a href="#pricing">Free vs Pro</a>
+        <a href="https://github.com/khanglvm/clipvault" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary" href="https://whop.com/khang-le/clipvault-pro-short-form-creator-sfx-music-vault/" target="_blank" rel="noopener">Get Pro — $19</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <h1>48 kHz short-form editing SFX and Content-ID-safe music beds.</h1>
+      <p class="lead">
+        36 custom DSP risers, sub drops, whooshes, caption pops, and retention stingers paired with 12 original -14 LUFS instrumental background beds. Audition every sound live below, grab 10 MIT starter SFX free on GitHub, or download the full commercial vault for $19 once.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://whop.com/khang-le/clipvault-pro-short-form-creator-sfx-music-vault/" target="_blank" rel="noopener">Download ClipVault Pro ($19 one-time)</a>
+        <a class="btn" href="https://github.com/khanglvm/clipvault/tree/main/starter" target="_blank" rel="noopener">Free 10-SFX Starter Pack (MIT)</a>
+      </div>
+      <div class="spec-bar">
+        <div class="spec-item">
+          <div class="spec-k">Sample Rate</div>
+          <div class="spec-v">48 kHz / 24-bit WAV + 320k MP3</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-k">Music Loudness</div>
+          <div class="spec-v">-14 LUFS Voiceover-Ready</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-k">Editors Supported</div>
+          <div class="spec-v">CapCut · Resolve · Premiere · FCP</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-k">Copyright Safety</div>
+          <div class="spec-v">Never Registered in Content ID</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="sfx">
+      <div class="sec-head">
+        <h2>36 Editing SFX (Click Any Pad to Audition)</h2>
+        <button class="btn" id="stop-all-btn" type="button">Stop Audio</button>
+      </div>
+      <div class="tabs" id="sfx-tabs"></div>
+      <div class="sfx-grid" id="sfx-grid"></div>
+    </section>
+
+    <section id="beds">
+      <div class="sec-head">
+        <h2>12 Background Music Beds (12-Second Previews · Full Masters in Pro)</h2>
+      </div>
+      <div class="tabs" id="music-tabs"></div>
+      <div class="track-list" id="track-list"></div>
+    </section>
+
+    <section id="pricing">
+      <div class="sec-head">
+        <h2>One-Time Download, Zero Subscriptions</h2>
+      </div>
+      <div class="compare">
+        <div class="plan">
+          <h3>Starter Pack</h3>
+          <div class="price">$0 <span>MIT License</span></div>
+          <ul>
+            <li>10 core editing SFX (48 kHz WAV + 320k MP3)</li>
+            <li>Sub riser, 808 drop, chest thump, whip whoosh, pops, cash bell</li>
+            <li>Direct GitHub download, zero signup required</li>
+          </ul>
+          <a class="btn" href="https://github.com/khanglvm/clipvault" target="_blank" rel="noopener">Download Starter on GitHub</a>
+        </div>
+        <div class="plan pro">
+          <h3>ClipVault Pro</h3>
+          <div class="price">$19 <span>one-time</span></div>
+          <ul>
+            <li>All 36 editing SFX in 48 kHz / 24-bit WAV + 320 kbps MP3</li>
+            <li>All 12 full-length -14 LUFS music beds (WAV + MP3 masters)</li>
+            <li>Commercial license for YouTube, TikTok, Reels, ads, and client work</li>
+            <li>Instant ZIP downloads delivered via Whop</li>
+          </ul>
+          <a class="btn btn-primary" href="https://whop.com/khang-le/clipvault-pro-short-form-creator-sfx-music-vault/" target="_blank" rel="noopener">Get ClipVault Pro — $19</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div>Built by <a href="https://khangle.dev" target="_blank" rel="noopener">Khang Le</a> · Original DSP SFX & newly generated beds</div>
+    <div>
+      Sibling kits:
+      <a href="https://khanglvm.github.io/soniclaunch/">SonicLaunch</a> ·
+      <a href="https://khanglvm.github.io/shaderloop/">ShaderLoop</a> ·
+      <a href="https://whop.com/khang-le/devcraft-studio-bundle-soniclaunch-pro-shaderloop-pro/">DevCraft Bundle ($45)</a>
+    </div>
+  </footer>
+
+  <script>
+    const PLAY_SVG = '<svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><polygon points="2,1 11,6 2,11"/></svg>';
+    const STOP_SVG = '<svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="8" height="8" rx="1"/></svg>';
+    const FREE_IDS = new Set([
+      "01-sub-swell-2s", "07-sub-drop-deep", "08-chest-thump", "13-air-whip-fast",
+      "15-paper-slide-swipe", "19-bubble-pop-clean", "21-mechanical-click",
+      "25-cash-register-bell", "27-chart-up-arpeggio", "31-warm-tape-hum"
+    ]);
+    let catalog = { sfx: [], music: [] };
+    let activeAudio = null;
+    let activeCard = null;
+    let sfxFilter = "all";
+    let musicFilter = "all";
+
+    function stopCurrent() {
+      if (activeAudio) {
+        activeAudio.pause();
+        activeAudio.currentTime = 0;
+        activeAudio = null;
+      }
+      if (activeCard) {
+        activeCard.classList.remove("playing");
+        const bar = activeCard.querySelector(".bar-fill");
+        if (bar) bar.style.width = "0%";
+        const btn = activeCard.querySelector(".play-btn");
+        if (btn) btn.innerHTML = PLAY_SVG;
+        activeCard = null;
+      }
+    }
+
+    function playSrc(url, cardEl) {
+      const same = activeCard === cardEl && activeAudio && !activeAudio.paused;
+      stopCurrent();
+      if (same) return;
+      const audio = new Audio(url);
+      activeAudio = audio;
+      activeCard = cardEl;
+      cardEl.classList.add("playing");
+      const btn = cardEl.querySelector(".play-btn");
+      if (btn) btn.innerHTML = STOP_SVG;
+      audio.addEventListener("timeupdate", () => {
+        const bar = cardEl.querySelector(".bar-fill");
+        if (bar && audio.duration) bar.style.width = (audio.currentTime / audio.duration * 100).toFixed(1) + "%";
+      });
+      audio.addEventListener("ended", () => {
+        if (activeAudio === audio) stopCurrent();
+      });
+      audio.play().catch(() => stopCurrent());
+    }
+
+    function renderSfx() {
+      const cats = ["all", "risers", "impacts", "whooshes", "pops", "stingers", "textures"];
+      const tabs = document.getElementById("sfx-tabs");
+      tabs.innerHTML = "";
+      cats.forEach(c => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "tab" + (sfxFilter === c ? " active" : "");
+        b.textContent = c === "all" ? `All (${catalog.sfx.length})` : c;
+        b.onclick = () => { sfxFilter = c; renderSfx(); };
+        tabs.appendChild(b);
+      });
+
+      const grid = document.getElementById("sfx-grid");
+      grid.innerHTML = "";
+      catalog.sfx
+        .filter(item => sfxFilter === "all" || item.category === sfxFilter)
+        .forEach(item => {
+          const isFree = FREE_IDS.has(item.id);
+          const card = document.createElement("button");
+          card.type = "button";
+          card.className = "sfx-card";
+          card.innerHTML = `
+            <div class="sfx-top">
+              <span class="sfx-name">${item.label}</span>
+              <span class="badge ${isFree ? "badge-free" : ""}">${isFree ? "FREE MIT" : "PRO"}</span>
+            </div>
+            <div class="sfx-meta">
+              <span>${item.category}</span>
+              <span>${item.duration}s</span>
+            </div>
+          `;
+          card.onclick = () => playSrc(`previews/sfx/${item.id}.mp3`, card);
+          grid.appendChild(card);
+        });
+    }
+
+    function renderMusic() {
+      const cats = ["all", "documentary", "finance", "podcast", "creator"];
+      const tabs = document.getElementById("music-tabs");
+      tabs.innerHTML = "";
+      cats.forEach(c => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "tab" + (musicFilter === c ? " active" : "");
+        b.textContent = c === "all" ? `All (${catalog.music.length})` : c;
+        b.onclick = () => { musicFilter = c; renderMusic(); };
+        tabs.appendChild(b);
+      });
+
+      const list = document.getElementById("track-list");
+      list.innerHTML = "";
+      catalog.music
+        .filter(item => musicFilter === "all" || item.category === musicFilter)
+        .forEach(item => {
+          const card = document.createElement("div");
+          card.className = "track-card";
+          card.innerHTML = `
+            <div class="track-row">
+              <button type="button" class="play-btn" aria-label="Play ${item.title}">${PLAY_SVG}</button>
+              <div class="track-info">
+                <div class="track-title">${item.title}</div>
+                <div class="track-cat">${item.category} · Full ${item.duration}s (-14 LUFS)</div>
+              </div>
+              <span class="badge">PRO</span>
+            </div>
+            <div class="bar-wrap"><div class="bar-fill"></div></div>
+          `;
+          card.querySelector(".play-btn").onclick = () => playSrc(`previews/${item.id}-preview.mp3`, card);
+          list.appendChild(card);
+        });
+    }
+
+    document.getElementById("stop-all-btn").onclick = stopCurrent;
+    fetch("catalog.json")
+      .then(r => r.json())
+      .then(data => {
+        catalog = data;
+        renderSfx();
+        renderMusic();
+      });
+  </script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+{
+  "sfx": [
+    {
+      "id": "01-sub-swell-2s",
+      "category": "risers",
+      "label": "Sub Swell 2s",
+      "duration": 2.0
+    },
+    {
+      "id": "02-sub-swell-4s",
+      "category": "risers",
+      "label": "Sub Swell 4s",
+      "duration": 4.0
+    },
+    {
+      "id": "03-shimmer-rise",
+      "category": "risers",
+      "label": "Metallic Shimmer Rise",
+      "duration": 2.5
+    },
+    {
+      "id": "04-reverse-cymbal",
+      "category": "risers",
+      "label": "Reverse Cymbal Swell",
+      "duration": 2.0
+    },
+    {
+      "id": "05-heartbeat-build",
+      "category": "risers",
+      "label": "Heartbeat Tension Build",
+      "duration": 3.5
+    },
+    {
+      "id": "06-glitch-accel",
+      "category": "risers",
+      "label": "Glitch Acceleration Rise",
+      "duration": 2.2
+    },
+    {
+      "id": "07-sub-drop-deep",
+      "category": "impacts",
+      "label": "Deep 808 Sub Drop",
+      "duration": 2.2
+    },
+    {
+      "id": "08-chest-thump",
+      "category": "impacts",
+      "label": "Punchy Chest Thump",
+      "duration": 1.1
+    },
+    {
+      "id": "09-metallic-slam",
+      "category": "impacts",
+      "label": "Cinematic Metallic Slam",
+      "duration": 2.0
+    },
+    {
+      "id": "10-glitch-cut-hit",
+      "category": "impacts",
+      "label": "Glitch Cut Hit",
+      "duration": 0.55
+    },
+    {
+      "id": "11-vinyl-brake-drop",
+      "category": "impacts",
+      "label": "Vinyl Brake Stop",
+      "duration": 0.85
+    },
+    {
+      "id": "12-bass-boom-wide",
+      "category": "impacts",
+      "label": "Wide Transition Boom",
+      "duration": 1.8
+    },
+    {
+      "id": "13-air-whip-fast",
+      "category": "whooshes",
+      "label": "Fast Air Whip",
+      "duration": 0.42
+    },
+    {
+      "id": "14-heavy-swoop-low",
+      "category": "whooshes",
+      "label": "Heavy Low-Pass Swoop",
+      "duration": 0.85
+    },
+    {
+      "id": "15-paper-slide-swipe",
+      "category": "whooshes",
+      "label": "Paper Slide Swipe",
+      "duration": 0.45
+    },
+    {
+      "id": "16-stereo-pan-whoosh",
+      "category": "whooshes",
+      "label": "Stereo Pan Whoosh",
+      "duration": 0.72
+    },
+    {
+      "id": "17-digital-glitch-zip",
+      "category": "whooshes",
+      "label": "Digital Zip Transition",
+      "duration": 0.35
+    },
+    {
+      "id": "18-camera-lens-zoom",
+      "category": "whooshes",
+      "label": "Camera Lens Zoom",
+      "duration": 0.52
+    },
+    {
+      "id": "19-bubble-pop-clean",
+      "category": "pops",
+      "label": "Clean Bubble Pop",
+      "duration": 0.14
+    },
+    {
+      "id": "20-bubble-pop-deep",
+      "category": "pops",
+      "label": "Deep Caption Pop",
+      "duration": 0.18
+    },
+    {
+      "id": "21-mechanical-click",
+      "category": "pops",
+      "label": "Crisp Mechanical Click",
+      "duration": 0.12
+    },
+    {
+      "id": "22-wood-marimba-tick",
+      "category": "pops",
+      "label": "Wooden Marimba Tick",
+      "duration": 0.22
+    },
+    {
+      "id": "23-typewriter-clack",
+      "category": "pops",
+      "label": "Typewriter Key Clack",
+      "duration": 0.14
+    },
+    {
+      "id": "24-notification-ping",
+      "category": "pops",
+      "label": "Subtle Notification Ping",
+      "duration": 0.55
+    },
+    {
+      "id": "25-cash-register-bell",
+      "category": "stingers",
+      "label": "Cash Register Subtle Bell",
+      "duration": 1.1
+    },
+    {
+      "id": "26-kpi-positive-chime",
+      "category": "stingers",
+      "label": "Positive KPI Chime",
+      "duration": 0.9
+    },
+    {
+      "id": "27-chart-up-arpeggio",
+      "category": "stingers",
+      "label": "Chart-Up Arpeggio",
+      "duration": 0.95
+    },
+    {
+      "id": "28-warning-buzz",
+      "category": "stingers",
+      "label": "Double Warning Buzz",
+      "duration": 0.45
+    },
+    {
+      "id": "29-record-scratch",
+      "category": "stingers",
+      "label": "Record Scratch Cut",
+      "duration": 0.48
+    },
+    {
+      "id": "30-clock-tick-tock",
+      "category": "stingers",
+      "label": "2s Clock Tick-Tock",
+      "duration": 2.0
+    },
+    {
+      "id": "31-warm-tape-hum",
+      "category": "textures",
+      "label": "Warm Analog Tape Hum",
+      "duration": 4.0
+    },
+    {
+      "id": "32-rain-on-glass",
+      "category": "textures",
+      "label": "Rain on Glass Bed",
+      "duration": 4.0
+    },
+    {
+      "id": "33-lofi-vinyl-crackle",
+      "category": "textures",
+      "label": "Lo-Fi Vinyl Crackle",
+      "duration": 4.0
+    },
+    {
+      "id": "34-newsroom-pulse",
+      "category": "textures",
+      "label": "Investigative Pulse Bed",
+      "duration": 4.0
+    },
+    {
+      "id": "35-deep-space-drone",
+      "category": "textures",
+      "label": "Deep Space Drone",
+      "duration": 4.0
+    },
+    {
+      "id": "36-studio-air-bed",
+      "category": "textures",
+      "label": "Clean Studio Air Bed",
+      "duration": 4.0
+    }
+  ],
+  "music": [
+    {
+      "id": "01-midnight-dossier",
+      "category": "documentary",
+      "title": "Midnight Dossier",
+      "duration": 168.0
+    },
+    {
+      "id": "02-paper-trail",
+      "category": "documentary",
+      "title": "Paper Trail",
+      "duration": 177.7
+    },
+    {
+      "id": "03-cold-signal",
+      "category": "documentary",
+      "title": "Cold Signal",
+      "duration": 172.3
+    },
+    {
+      "id": "04-capital-velocity",
+      "category": "finance",
+      "title": "Capital Velocity",
+      "duration": 179.0
+    },
+    {
+      "id": "05-quarterly-edge",
+      "category": "finance",
+      "title": "Quarterly Edge",
+      "duration": 175.5
+    },
+    {
+      "id": "06-obsidian-vault",
+      "category": "finance",
+      "title": "Obsidian Vault",
+      "duration": 177.3
+    },
+    {
+      "id": "07-quiet-resolve",
+      "category": "podcast",
+      "title": "Quiet Resolve",
+      "duration": 156.7
+    },
+    {
+      "id": "08-concrete-drive",
+      "category": "podcast",
+      "title": "Concrete Drive",
+      "duration": 172.5
+    },
+    {
+      "id": "09-summit-rise",
+      "category": "podcast",
+      "title": "Summit Rise",
+      "duration": 127.1
+    },
+    {
+      "id": "10-sunday-edit",
+      "category": "creator",
+      "title": "Sunday Edit",
+      "duration": 179.6
+    },
+    {
+      "id": "11-neon-cut",
+      "category": "creator",
+      "title": "Neon Cut",
+      "duration": 62.8
+    },
+    {
+      "id": "12-frame-lock",
+      "category": "creator",
+      "title": "Frame Lock",
+      "duration": 173.1
+    }
+  ]
+}
