@@ -1,0 +1,37 @@
+Filename,CatID,Category,FXName,CreatorID,SourceID,SampleRate,BitDepth,DurationSec,Description,OriginalFile
+IMPCT_SubDropDeep_KL_ClipVault.wav,IMPCT,Impact,SubDropDeep,KL,ClipVault,48000,24,2.2,"Impact - SubDropDeep (48kHz 24-bit, UCS IMPCT)",07-sub-drop-deep.wav
+IMPCT_ChestThump_KL_ClipVault.wav,IMPCT,Impact,ChestThump,KL,ClipVault,48000,24,1.1,"Impact - ChestThump (48kHz 24-bit, UCS IMPCT)",08-chest-thump.wav
+IMPCT_MetallicSlam_KL_ClipVault.wav,IMPCT,Impact,MetallicSlam,KL,ClipVault,48000,24,2.0,"Impact - MetallicSlam (48kHz 24-bit, UCS IMPCT)",09-metallic-slam.wav
+IMPCT_GlitchCutHit_KL_ClipVault.wav,IMPCT,Impact,GlitchCutHit,KL,ClipVault,48000,24,0.55,"Impact - GlitchCutHit (48kHz 24-bit, UCS IMPCT)",10-glitch-cut-hit.wav
+IMPCT_VinylBrakeDrop_KL_ClipVault.wav,IMPCT,Impact,VinylBrakeDrop,KL,ClipVault,48000,24,0.85,"Impact - VinylBrakeDrop (48kHz 24-bit, UCS IMPCT)",11-vinyl-brake-drop.wav
+IMPCT_BassBoomWide_KL_ClipVault.wav,IMPCT,Impact,BassBoomWide,KL,ClipVault,48000,24,1.8,"Impact - BassBoomWide (48kHz 24-bit, UCS IMPCT)",12-bass-boom-wide.wav
+UI_BubblePopClean_KL_ClipVault.wav,UI,User Interface,BubblePopClean,KL,ClipVault,48000,24,0.14,"User Interface - BubblePopClean (48kHz 24-bit, UCS UI)",19-bubble-pop-clean.wav
+UI_BubblePopDeep_KL_ClipVault.wav,UI,User Interface,BubblePopDeep,KL,ClipVault,48000,24,0.18,"User Interface - BubblePopDeep (48kHz 24-bit, UCS UI)",20-bubble-pop-deep.wav
+UI_MechanicalClick_KL_ClipVault.wav,UI,User Interface,MechanicalClick,KL,ClipVault,48000,24,0.12,"User Interface - MechanicalClick (48kHz 24-bit, UCS UI)",21-mechanical-click.wav
+UI_WoodMarimbaTick_KL_ClipVault.wav,UI,UI Tick,WoodMarimbaTick,KL,ClipVault,48000,24,0.22,"UI Tick - WoodMarimbaTick (48kHz 24-bit, UCS UI)",22-wood-marimba-tick.wav
+OFCE_TypewriterClack_KL_ClipVault.wav,OFCE,Office Typing,TypewriterClack,KL,ClipVault,48000,24,0.14,"Office Typing - TypewriterClack (48kHz 24-bit, UCS OFCE)",23-typewriter-clack.wav
+UI_NotificationPing_KL_ClipVault.wav,UI,User Interface,NotificationPing,KL,ClipVault,48000,24,0.55,"User Interface - NotificationPing (48kHz 24-bit, UCS UI)",24-notification-ping.wav
+DSGN_SubSwell2s_KL_ClipVault.wav,DSGN,Designed SFX,SubSwell2s,KL,ClipVault,48000,24,2.0,"Designed SFX - SubSwell2s (48kHz 24-bit, UCS DSGN)",01-sub-swell-2s.wav
+DSGN_SubSwell4s_KL_ClipVault.wav,DSGN,Designed SFX,SubSwell4s,KL,ClipVault,48000,24,4.0,"Designed SFX - SubSwell4s (48kHz 24-bit, UCS DSGN)",02-sub-swell-4s.wav
+DSGN_ShimmerRise_KL_ClipVault.wav,DSGN,Designed SFX,ShimmerRise,KL,ClipVault,48000,24,2.5,"Designed SFX - ShimmerRise (48kHz 24-bit, UCS DSGN)",03-shimmer-rise.wav
+DSGN_ReverseCymbal_KL_ClipVault.wav,DSGN,Designed SFX,ReverseCymbal,KL,ClipVault,48000,24,2.0,"Designed SFX - ReverseCymbal (48kHz 24-bit, UCS DSGN)",04-reverse-cymbal.wav
+DSGN_HeartbeatBuild_KL_ClipVault.wav,DSGN,Designed SFX,HeartbeatBuild,KL,ClipVault,48000,24,3.5,"Designed SFX - HeartbeatBuild (48kHz 24-bit, UCS DSGN)",05-heartbeat-build.wav
+DSGN_GlitchAccel_KL_ClipVault.wav,DSGN,Designed SFX,GlitchAccel,KL,ClipVault,48000,24,2.2,"Designed SFX - GlitchAccel (48kHz 24-bit, UCS DSGN)",06-glitch-accel.wav
+OFCE_CashRegisterBell_KL_ClipVault.wav,OFCE,Cash Register,CashRegisterBell,KL,ClipVault,48000,24,1.1,"Cash Register - CashRegisterBell (48kHz 24-bit, UCS OFCE)",25-cash-register-bell.wav
+UI_KpiPositiveChime_KL_ClipVault.wav,UI,User Interface,KpiPositiveChime,KL,ClipVault,48000,24,0.9,"User Interface - KpiPositiveChime (48kHz 24-bit, UCS UI)",26-kpi-positive-chime.wav
+MUSC_ChartUpArpeggio_KL_ClipVault.wav,MUSC,Musical Stinger,ChartUpArpeggio,KL,ClipVault,48000,24,0.95,"Musical Stinger - ChartUpArpeggio (48kHz 24-bit, UCS MUSC)",27-chart-up-arpeggio.wav
+UI_WarningBuzz_KL_ClipVault.wav,UI,User Interface,WarningBuzz,KL,ClipVault,48000,24,0.45,"User Interface - WarningBuzz (48kHz 24-bit, UCS UI)",28-warning-buzz.wav
+DSGN_RecordScratch_KL_ClipVault.wav,DSGN,Designed SFX,RecordScratch,KL,ClipVault,48000,24,0.48,"Designed SFX - RecordScratch (48kHz 24-bit, UCS DSGN)",29-record-scratch.wav
+CLOCK_ClockTickTock_KL_ClipVault.wav,CLOCK,Clock,ClockTickTock,KL,ClipVault,48000,24,2.0,"Clock - ClockTickTock (48kHz 24-bit, UCS CLOCK)",30-clock-tick-tock.wav
+AMB_WarmTapeHum_KL_ClipVault.wav,AMB,Ambience Texture,WarmTapeHum,KL,ClipVault,48000,24,4.0,"Ambience Texture - WarmTapeHum (48kHz 24-bit, UCS AMB)",31-warm-tape-hum.wav
+RAIN_RainOnGlass_KL_ClipVault.wav,RAIN,Rain,RainOnGlass,KL,ClipVault,48000,24,4.0,"Rain - RainOnGlass (48kHz 24-bit, UCS RAIN)",32-rain-on-glass.wav
+AMB_LofiVinylCrackle_KL_ClipVault.wav,AMB,Ambience Texture,LofiVinylCrackle,KL,ClipVault,48000,24,4.0,"Ambience Texture - LofiVinylCrackle (48kHz 24-bit, UCS AMB)",33-lofi-vinyl-crackle.wav
+AMB_NewsroomPulse_KL_ClipVault.wav,AMB,Ambience Texture,NewsroomPulse,KL,ClipVault,48000,24,4.0,"Ambience Texture - NewsroomPulse (48kHz 24-bit, UCS AMB)",34-newsroom-pulse.wav
+AMB_DeepSpaceDrone_KL_ClipVault.wav,AMB,Ambience Texture,DeepSpaceDrone,KL,ClipVault,48000,24,4.0,"Ambience Texture - DeepSpaceDrone (48kHz 24-bit, UCS AMB)",35-deep-space-drone.wav
+AMB_StudioAirBed_KL_ClipVault.wav,AMB,Ambience Texture,StudioAirBed,KL,ClipVault,48000,24,4.0,"Ambience Texture - StudioAirBed (48kHz 24-bit, UCS AMB)",36-studio-air-bed.wav
+WHOOSH_AirWhipFast_KL_ClipVault.wav,WHOOSH,Whoosh,AirWhipFast,KL,ClipVault,48000,24,0.42,"Whoosh - AirWhipFast (48kHz 24-bit, UCS WHOOSH)",13-air-whip-fast.wav
+WHOOSH_HeavySwoopLow_KL_ClipVault.wav,WHOOSH,Whoosh,HeavySwoopLow,KL,ClipVault,48000,24,0.85,"Whoosh - HeavySwoopLow (48kHz 24-bit, UCS WHOOSH)",14-heavy-swoop-low.wav
+WHOOSH_PaperSlideSwipe_KL_ClipVault.wav,WHOOSH,Whoosh,PaperSlideSwipe,KL,ClipVault,48000,24,0.45,"Whoosh - PaperSlideSwipe (48kHz 24-bit, UCS WHOOSH)",15-paper-slide-swipe.wav
+WHOOSH_StereoPanWhoosh_KL_ClipVault.wav,WHOOSH,Whoosh,StereoPanWhoosh,KL,ClipVault,48000,24,0.72,"Whoosh - StereoPanWhoosh (48kHz 24-bit, UCS WHOOSH)",16-stereo-pan-whoosh.wav
+DSGN_DigitalGlitchZip_KL_ClipVault.wav,DSGN,Designed SFX,DigitalGlitchZip,KL,ClipVault,48000,24,0.35,"Designed SFX - DigitalGlitchZip (48kHz 24-bit, UCS DSGN)",17-digital-glitch-zip.wav
+CAM_CameraLensZoom_KL_ClipVault.wav,CAM,Camera,CameraLensZoom,KL,ClipVault,48000,24,0.52,"Camera - CameraLensZoom (48kHz 24-bit, UCS CAM)",18-camera-lens-zoom.wav
